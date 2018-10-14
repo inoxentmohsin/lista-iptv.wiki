@@ -1,6 +1,6 @@
 ## Lista IPTV
 
-https://wwww.babyelectro.com la mejor fuente gratuita de canales latinos de IPTV😎. Buscamos activamente nuevos enlaces y también eliminamos activamente los enlaces rotos de las listas de reproducción.
+https://www.babyelectro.com la mejor fuente gratuita de canales latinos de IPTV😎. Buscamos activamente nuevos enlaces y también eliminamos activamente los enlaces rotos de las listas de reproducción.
 
 Latino IPTV - https://pastebin.com/yNgZ3bkp
 
